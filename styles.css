@@ -152,8 +152,8 @@ ul   { list-style: none; }
 .countdown {
   max-width: 640px;
   margin: 0 auto 34px;
-  background: rgba(255,255,255,.10);
-  border: 1px solid rgba(255,255,255,.22);
+  background: rgba(7, 30, 40, .82);
+  border: 1px solid rgba(255,255,255,.20);
   backdrop-filter: blur(10px);
   border-radius: 18px;
   padding: 26px 24px 22px;
@@ -161,11 +161,11 @@ ul   { list-style: none; }
 }
 .countdown__label {
   font-family: var(--font-body);
-  font-size: .78rem;
+  font-size: .82rem;
   font-weight: 700;
-  letter-spacing: .18em;
+  letter-spacing: .16em;
   text-transform: uppercase;
-  color: var(--sand);
+  color: #F7B95C;
   margin-bottom: 16px;
 }
 .countdown__grid {
@@ -174,7 +174,8 @@ ul   { list-style: none; }
   gap: 10px;
 }
 .cd-unit {
-  background: rgba(255,255,255,.10);
+  background: rgba(0,0,0,.32);
+  border: 1px solid rgba(255,255,255,.10);
   border-radius: 12px;
   padding: 14px 6px 11px;
 }
@@ -193,12 +194,12 @@ ul   { list-style: none; }
   font-weight: 700;
   letter-spacing: .16em;
   text-transform: uppercase;
-  color: rgba(255,255,255,.65);
+  color: rgba(255,255,255,.88);
   margin-top: 8px;
 }
 .countdown__date {
   font-size: .9rem;
-  color: rgba(255,255,255,.75);
+  color: rgba(255,255,255,.88);
   margin-top: 16px;
 }
 .countdown__party {
@@ -213,7 +214,7 @@ ul   { list-style: none; }
 .countdown--party .countdown__grid,
 .countdown--party .countdown__label { display: none; }
 .countdown--party .countdown__party { display: block; }
-.countdown--party { background: rgba(226,138,34,.28); border-color: rgba(255,255,255,.4); }
+.countdown--party { background: rgba(138,68,8,.88); border-color: rgba(255,255,255,.45); }
 
 /* ── SECTION BASE ── */
 .section { padding: 100px 0; }
