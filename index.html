@@ -7,7 +7,7 @@
   <meta name="description" content="Teddy Rogers' Summer &amp; Fall 2026 adventures — Sail 250, pool days, the Minecraft Banana Hunt, go-karts, Busch Gardens, hockey, and back to school.">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;700&family=Nunito:wght@400;600;700&family=Press+Start+2P&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -15,8 +15,10 @@
   <!-- NAV -->
   <nav class="nav" id="nav">
     <a class="nav__logo" href="#">TR</a>
+    <a class="nav__play nav__play--mobile" href="ribbit-zap.html">&#x1F438; Play</a>
     <button class="nav__burger" id="burger" aria-label="Menu">&#9776;</button>
     <ul class="nav__links" id="navLinks">
+      <li class="nav__play-item"><a class="nav__play" href="ribbit-zap.html">&#x1F438; Play Ribbit Zap!</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#summer">Summer</a></li>
       <li><a href="#fall">Fall</a></li>
@@ -48,9 +50,33 @@
         <p class="countdown__date">September 23, 2026</p>
       </div>
 
-      <a href="#summer" class="btn btn--hero">Explore the Adventures</a>
+      <div class="hero__ctas">
+        <a href="ribbit-zap.html" class="btn btn--play">&#x1F438; Play Ribbit Zap!</a>
+        <a href="#summer" class="btn btn--hero">Explore the Adventures</a>
+      </div>
     </div>
   </header>
+
+  <!-- TEDDY'S ARCADE -->
+  <section class="arcade" id="arcade">
+    <div class="container arcade__grid">
+      <a class="arcade__screen" href="ribbit-zap.html" aria-label="Play Ribbit Zap">
+        <img src="assets/images/ribbit-zap-cover.jpg" alt="Ribbit Zap title screen: a pixel-art frog on a lily pad under a purple sunset">
+        <span class="arcade__ribbon">NEW!</span>      </a>
+      <div class="arcade__text">
+        <span class="arcade__eyebrow">Teddy&rsquo;s Arcade</span>
+        <h2 class="arcade__title">Ribbit<br><span>Zap!</span></h2>
+        <p>Teddy and Dad made a real video game! Zap flies with your froggy tongue, grab the golden bugs, catch clocks for extra time, dodge the birds &mdash; and tap the Fly King five times to take him down.</p>
+        <ul class="arcade__chips">
+          <li>&#x1FAB0; 30-second rounds</li>
+          <li>&#x1F3C6; 3 difficulty levels</li>
+          <li>&#x1F46B; 2-player mode</li>
+          <li>&#x1F4F1; Phone, tablet &amp; computer</li>
+        </ul>
+        <a href="ribbit-zap.html" class="arcade__btn">&#9654; Play Now</a>
+      </div>
+    </div>
+  </section>
 
   <!-- ABOUT -->
   <section class="section about" id="about">
@@ -286,6 +312,7 @@
     <div class="container footer__inner">
       <p class="footer__logo">TR</p>
       <p class="footer__tagline">Teddy Rogers &middot; Almost 7 &middot; Always Adventuring</p>
+      <p class="footer__play"><a href="ribbit-zap.html">&#x1F438; Play Ribbit Zap!</a></p>
       <p class="footer__copy">&copy; 2026 &middot; Made with love by Dad</p>
     </div>
   </footer>
